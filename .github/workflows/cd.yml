@@ -1,16 +1,10 @@
 name: CD
 
 on:
-  workflow-run:
-    workflows: ['CI']
-    types: [completed]
-    branches:
-      - advanced
-  workflow-dispatch:
+  workflow-call:
 
 jobs:
   deploy:
-    if: github.event.workflow_run.conclusion == "success"
     runs-on: self-hosted
     steps:
       - name: Code checkout
