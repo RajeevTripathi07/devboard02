@@ -40,9 +40,10 @@ jobs:
       - name: Docker build and push
         uses: docker/build-push-action@v7
         with:
-          context: ./frontend/Dockerfile.multistage
+          context: ./frontend/dockerfile.multistage
           push: true
           tags: ${{vars.DOCKERHUB_USERNAME}}/devboard-frontend:latest
+  # new added
   # backend:
   #   steps:
   #     - Lint:
