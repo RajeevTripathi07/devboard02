@@ -1,6 +1,6 @@
 name: CI
 
-# this will trigger the workflow
+# this will trigger the workflow and do the job
 on:
   push:
     branches: [advanced]
